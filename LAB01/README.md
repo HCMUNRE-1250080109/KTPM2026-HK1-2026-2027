@@ -9,4 +9,4 @@
 
 - **JDK:** 25
 - **Build tool:** Apache Maven
-- **IDE:** NetBeans
+- **IDE:** NetBeans 32
